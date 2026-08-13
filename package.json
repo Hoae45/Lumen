@@ -1,0 +1,12 @@
+{
+  "name": "lumen-server",
+  "version": "1.0.0",
+  "description": "Registration and student-ID server for the Lumen AI tutor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
